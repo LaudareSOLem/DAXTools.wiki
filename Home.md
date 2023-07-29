@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 Welcome to the DAXTools wiki! This quick reference of the commands in this module will get you startet. For more information check the page of each command. Jolly automation! \\[T]/
 
 ## Command index
