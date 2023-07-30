@@ -1,7 +1,7 @@
 ## Introduction
 Welcome to the DAXTools wiki! This quick reference of the commands in this module will get you startet. For more information check the page of each command. Jolly automation! \\[T]/
 
-## Command index
+## Overview
 
 ### New-DAXAutorunXML
 Creates an XML file that can be passed to ax32.exe to do stuff in silent mode. Currently supported are
